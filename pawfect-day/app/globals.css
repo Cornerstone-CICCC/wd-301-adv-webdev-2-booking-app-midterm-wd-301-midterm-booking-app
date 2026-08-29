@@ -1,0 +1,64 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Outfit:wght@100..900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-cream: #faf6ef;
+  --color-cream-dark: #f0e9df;
+  --color-terra: #c8552a;
+  --color-terra-dark: #a8421d;
+  --color-terra-light: #f5ddd4;
+  --color-terra-faint: #fdf0eb;
+  --color-amber: #d4920a;
+  --color-amber-light: #fbf0dc;
+  --color-sage: #4e6e54;
+  --color-sage-light: #e0ebe2;
+  --color-brown: #2c1a0e;
+  --color-brown-mid: #7a6354;
+  --color-warm-muted: #ede4d8;
+  --color-warm-border: #ddd0c0;
+  --font-sans: "Outfit", sans-serif;
+  --font-display: "Fraunces", serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--color-cream);
+  color: var(--color-brown);
+  font-family: var(--font-sans);
+}
+
+p, tbody, li, a, span, button, input, textarea {
+  font-family: var(--font-sans);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-display);
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+
+.staff-avatar {
+  align-items: center !important;
+  background-color: #f5ddd4 !important;
+  border-radius: 50% !important;
+  color: #c6532c !important;
+  display: flex !important;
+  flex: 0 0 48px !important;
+  font-size: 18px !important;
+  font-weight: 700 !important;
+  height: 48px !important;
+  justify-content: center !important;
+  line-height: 1 !important;
+  width: 48px !important;
+}
